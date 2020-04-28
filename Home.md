@@ -1,1 +1,1 @@
-###  Welcome to the MoGplus_tutorial_2020 wiki!
+###  Guide to MoG+ home and search pages

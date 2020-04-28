@@ -1,0 +1,1 @@
+ Previous version of MoG+ (NIG_MoG)

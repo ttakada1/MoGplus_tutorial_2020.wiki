@@ -36,6 +36,31 @@
 3-2-b)  
   
 3-2-c)  
+
+  
+![mogplus_sequencecutter_result2](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result2.png)  
+
+3-2-d)  
+  
+3-2-e)  
+  
+3-2-f)  
+  
+3-2-g)  
+  
+3-2-h)  
+  
+3-2-i)  
+
+
+
+
+
+
+
+
+
+
   
 
 

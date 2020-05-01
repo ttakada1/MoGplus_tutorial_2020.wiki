@@ -6,12 +6,7 @@ MoG+ Blast
   
   
 4-a)  
-  
-4-a)  
-  
-4-a)  
-  
-4-b)  
+Megablast (Zhang Z, Schwartz S, Wagner L, Miller W (2000) A greedy algorithm for aligning DNA sequences. J Comput Biol 7:203–214)
   
 4-c)  
   
@@ -22,6 +17,7 @@ MoG+ Blast
 4-f)  
   
 4-g)  
+blat (Kent, W.J. 2002. BLAT -- The BLAST-Like Alignment Tool. Genome Research 4: 656-664.)
   
 4-h)  
   

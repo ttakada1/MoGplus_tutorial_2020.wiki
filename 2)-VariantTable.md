@@ -21,4 +21,4 @@ Description of the VariantTable functions
 2-i)  
   
   
-
+![VariantTable result exsample](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_varianttable_result1.png)

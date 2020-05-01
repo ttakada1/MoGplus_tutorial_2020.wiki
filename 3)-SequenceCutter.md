@@ -1,6 +1,39 @@
 ### 3-1) Description of the SequenceCutter functions  
 
 ![Mog+ Sequence Cutter](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter.png)  
+  
+3-1-a)  
+  
+3-1-b)  
+  
+3-1-c)  
+  
+3-1-d)  
+  
+3-1-e)  
+  
+3-1-f)  
+  
+3-1-g)  
+  
+3-1-h)  
+  
+3-1-i)  
+  
+3-1-j)  
+  
+3-1-k)  
 
-### 3-2) Description of the results of SequenceCutter search 
+3-1-l)  
 
+3-1-m)  
+
+### 3-2) Description of the results of SequenceCutter search  
+![mogplus_sequencecutter_result1](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result1.png)
+  
+3-2-a)  
+  
+3-2-b)  
+  
+3-2-c)  
+  

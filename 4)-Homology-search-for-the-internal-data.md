@@ -6,7 +6,9 @@ MoG+ provides two algorithms (Megablast and blat) as a homology search function 
   
   
 4-a)  
-Megablast (Zhang Z, Schwartz S, Wagner L, Miller W (2000) A greedy algorithm for aligning DNA sequences. J Comput Biol 7:203–214)
+Megablast 
+
+(Zhang Z, Schwartz S, Wagner L, Miller W (2000) A greedy algorithm for aligning DNA sequences. J Comput Biol 7:203–214)
   
 4-c)  
   

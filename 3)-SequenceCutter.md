@@ -4,7 +4,7 @@
 
 ![Mog+ Sequence Cutter](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter.png)  
   
-3-1-a)  
+3-1-a) Select the mouse strain names to obtain the fixed length of pseudo-nucleotide sequences.
   
 3-1-b)  
   

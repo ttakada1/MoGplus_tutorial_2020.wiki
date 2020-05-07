@@ -35,7 +35,7 @@
 
 2-2-c) Data retrieval results can be displayed on the Map View.
   
-2-2-d)  
+2-2-d) The first column of the data retrieval results shows the selected mouse strains. The background color of each strain that belonging to Mishima Battery indicates different subspecies.
   
 2-2-e)  
   

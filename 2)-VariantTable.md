@@ -4,9 +4,9 @@
 
 ![MoG+ VariantTable](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_varianttable.png)  
 
-2-1-a)  
+2-1-a)  Reference mouse strain is displayed.
   
-2-1-b)  
+2-1-b)  Mouse strains belonging to Mishima Battery (with explanation) are displayed.
 
 2-1-c)  
   

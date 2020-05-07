@@ -14,7 +14,7 @@
   
 2-1-e)  It is used to select / deselect mouse strains registered in dbSNP which stored in MoG+.
   
-2-1-f)  
+2-1-f)  You can obtain polymorphism information from the chromosomal position. Checking the selection circle, then select the chromosome number and specify the start and end position for the desired data retrieval.  
   
 2-1-g)  
   

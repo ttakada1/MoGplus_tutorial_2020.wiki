@@ -13,7 +13,7 @@
   
 1-e)  [Download] You can download various information about genomic polymorphism and phenotype variations related to MoG+ associated mouse strains.  
   
-1-f)  [Download NBRP Genome] MoG+ have released genome information analyzed by the support of the NBRP genome information upgrading project.  
+1-f)  [Download NBRP Genome] MoG+ have released genome information which analyzed by the support of NBRP genome information upgrading project.
   
 1-g)  [Citing MoG+] Regarding the use of data stored in MoG+.  
   

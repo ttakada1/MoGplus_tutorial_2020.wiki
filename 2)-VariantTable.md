@@ -18,12 +18,11 @@
   
 2-1-g)  Used when executing function [f].
   
-2-1-h)  
-
-2-1-i)  
+2-1-h)  You can obtain nucleotide polymorphism information distributed in the CDS by checking the selection circle and entering any gene symbol.  
   
- 
- 
+2-1-i)  Used when executing [h]. When CDS is selected, Target CDS Information is displayed.
+  
+
 ### 2-2) Description of the results for VariantTable search
 ![VariantTable result exsample](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_varianttable_result1.png)  
   

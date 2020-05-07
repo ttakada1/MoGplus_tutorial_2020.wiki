@@ -10,7 +10,7 @@
   
 3-1-c) Select the chromosome number and specify the start position and end position of the desired display area of pseudo-nucleotide sequences.
   
-3-1-d)  
+3-1-d)  Select to get the requested nucleotide sequence.
   
 3-1-e)  
   

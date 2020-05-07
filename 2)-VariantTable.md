@@ -31,9 +31,9 @@
 
 2-2-a) Data retrieval area is displayed by the chromosome number and coordinates.
   
-2-2-b)  
+2-2-b) You can downloa the data retrieval results as a tsv file.
 
-2-2-c)  
+2-2-c) Data retrieval results can be displayed on the Map View.
   
 2-2-d)  
   

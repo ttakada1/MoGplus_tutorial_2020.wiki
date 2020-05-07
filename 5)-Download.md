@@ -1,4 +1,4 @@
- Function to download internal data 
+[Download] You can download various information about genomic polymorphism and phenotype variations related to MoG+ associated mouse strains.  
 
 ![MoG+ download](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_download.png)  
   

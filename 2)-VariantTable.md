@@ -8,9 +8,9 @@
   
 2-1-b)  Mouse strains belonging to Mishima Battery are displayed.
 
-2-1-c)  Mouse strains registered in dbSNP and stored in MoG + are displayed.
+2-1-c)  Mouse strains registered in dbSNP and stored in MoG+ are displayed.
   
-2-1-d)  Mouse strains registered in dbSNP which stored in MoG + are displayed.
+2-1-d)  Mouse strains registered in dbSNP which stored in MoG+ are displayed.
   
 2-1-e)  It is used to select / deselect mouse strains registered in dbSNP which stored in MoG+.
   

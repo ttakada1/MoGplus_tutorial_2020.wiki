@@ -16,7 +16,7 @@
   
 2-1-f)  You can obtain nucleotide polymorphism information from the chromosomal position. Checking the selection circle, then select the chromosome number and specify the start and end position for the desired data retrieval.  
   
-2-1-g)  
+2-1-g)  Used when executing function [f].
   
 2-1-h)  
 

@@ -43,17 +43,17 @@
   
 ![mogplus_sequencecutter_result2](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result2.png)  
 
-3-2-d)  
+3-2-d) The search results when the CDS button is selected, and then Kit gene is filled out are shown below.
   
-3-2-e)  
+3-2-e) Display complementary strand to the sequence obtained by the action of [d].
   
-3-2-f)  
+3-2-f) Convert the displayed nucleotide sequence to the RNA sequence.
   
-3-2-g)  
+3-2-g) Convert the displayed nucleotide sequence to the corresponding amino acid sequence.
   
-3-2-h)  
+3-2-h) The forward / reverse sequence of the displayed nucleotide sequence is converted to the corresponding amino acid sequence in which the frame is shifted by one nucleotide base.
   
-3-2-i)  
+3-2-i) The result of the function [e] that displays the complementary strand of the displayed nucleotide sequenceobtained by the action of [d] is shown.
 
 
 

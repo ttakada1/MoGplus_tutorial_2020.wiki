@@ -37,7 +37,7 @@
   
 2-2-d) The first column of the data retrieval results shows the selected mouse strains. The background color of each strain that belonging to Mishima Battery indicates group of subspecies.
   
-2-2-e)  
+2-2-e) The coordinates with nucleotide polymorphisms are displayed in the first line of the search results.
   
 2-2-f)  
   

@@ -12,9 +12,9 @@
   
 3-1-d)  Select to get the requested nucleotide sequence.
   
-3-1-e)  
+3-1-e) You can obtain pseudo-nucleotide sequence corresponding to CDS of the reference strain.
   
-3-1-f)  
+3-1-f)  You can select the option to obtain the upstream and downstream nucleotide sequence of the start and end of the  pseudo-nucleotide sequence corresponding to CDS of the reference strain.
   
 3-1-g)  
   

@@ -29,7 +29,7 @@
   
 ### Explanation of VariantTable search results
 
-2-2-a)  
+2-2-a) Data retrieval area is displayed by the chromosome number and coordinates.
   
 2-2-b)  
 

@@ -6,7 +6,7 @@
 
 2-1-a)  Reference mouse strain is displayed.
   
-2-1-b)  Mouse strains belonging to Mishima Battery (with explanation) are displayed.
+2-1-b)  Mouse strains belonging to Mishima Battery are displayed.
 
 2-1-c)  Mouse strains registered in dbSNP and stored in MoG + are displayed.
   

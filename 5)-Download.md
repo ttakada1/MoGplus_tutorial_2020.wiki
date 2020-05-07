@@ -6,7 +6,9 @@
   
 5-b) MoG+ have released polymorphism data (tsv format) related to MSM/Ms and JF1/Ms strains. 
   
-5-c)  
+5-c) High quality version of MSM/Ms nucleotide polymorphism data (Information on data production will be disclosed later.
+). 
+
   
 5-d)  
   

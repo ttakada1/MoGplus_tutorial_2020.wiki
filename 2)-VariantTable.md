@@ -10,7 +10,7 @@
 
 2-1-c)  Mouse strains registered in dbSNP and stored in MoG + are displayed.
   
-2-1-d)  
+2-1-d)  It is used to select / deselect mouse strains registered in dbSNP which stored in MoG+.
   
 2-1-e)  
   

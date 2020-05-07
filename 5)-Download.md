@@ -2,7 +2,7 @@
 
 ![MoG+ download](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_download.png)  
   
-5-a)  
+5-a) The data related to Oka et al., 2014 (https://doi.org/10.1371/journal.pgen.1004301).  
   
 5-b)  
   

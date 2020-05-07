@@ -14,21 +14,21 @@
   
 3-1-e) You can obtain pseudo-nucleotide sequence corresponding to CDS of the reference strain.
   
-3-1-f)  You can select the option to obtain the upstream and downstream nucleotide sequence of the start and end of the  pseudo-nucleotide sequence corresponding to CDS of the reference strain.
+3-1-f) You can select the option to obtain the upstream and downstream nucleotide sequence of the start and end of the  pseudo-nucleotide sequence corresponding to CDS of the reference strain.
   
-3-1-g)  
+3-1-g) Select to get the requested pseudo-nucleotide sequences.
   
-3-1-h)  
+3-1-h) The actions of [d] and [g] will display the selected pseudo-nucleotide sequences here.
   
-3-1-i)  
+3-1-i) This button is for displaying the complementary strand of the displayed nucleotide sequence. It also works when an arbitrary nucleotide sequence is entered in [h].
   
-3-1-j)  
+3-1-j) Convert the displayed nucleotide sequence to the RNA sequences.
   
-3-1-k)  
+3-1-k) Convert the displayed nucleotide sequence to the corresponding amino acid sequence.
 
-3-1-l)  
+3-1-l) The forward / reverse sequence of the displayed nucleotide sequence is converted to the corresponding amino acid sequence in which the frame is shifted by one nucleotide base.
 
-3-1-m)  
+3-1-m) The information converted by the [i-l] action is displayed.
 
 ### 3-2) Description of the results of SequenceCutter search  
 ![mogplus_sequencecutter_result1](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result1.png)

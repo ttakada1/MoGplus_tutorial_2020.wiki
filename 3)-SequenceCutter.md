@@ -33,11 +33,12 @@
 ### 3-2) Description of the results of SequenceCutter search  
 ![mogplus_sequencecutter_result1](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result1.png)
   
-3-2-a)  
+3-2-a) The following  an example shows searching when the Kit gene by selecting the CDS button.
   
-3-2-b)  
+3-2-b) You can select the option to obtain the upstream and downstream nucleotide sequence of the start and end of the nucleotide sequence covered by CDS.
+
   
-3-2-c)  
+3-2-c) When you select the CDS, not only the pseudo-nucleotide sequences of the corresponding nucleotide sequence but also information of the CDS that can be linked to various information in the public databases are displayed. There is also a link button to UCSC and Ensembl genome browsers.
 
   
 ![mogplus_sequencecutter_result2](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result2.png)  

@@ -4,7 +4,7 @@
   
 5-a) The data related to Oka et al., 2014 (https://doi.org/10.1371/journal.pgen.1004301).  
   
-5-b)  
+5-b) MoG+ have released polymorphism data (tsv format) related to MSM/Ms and JF1/Ms strains. 
   
 5-c)  
   

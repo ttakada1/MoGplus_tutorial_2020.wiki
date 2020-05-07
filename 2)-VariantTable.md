@@ -8,7 +8,7 @@
   
 2-1-b)  Mouse strains belonging to Mishima Battery (with explanation) are displayed.
 
-2-1-c)  
+2-1-c)  Mouse strains registered in dbSNP and stored in MoG + are displayed.
   
 2-1-d)  
   

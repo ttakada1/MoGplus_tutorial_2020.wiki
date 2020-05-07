@@ -10,22 +10,23 @@ Megablast
 
 (Zhang Z, Schwartz S, Wagner L, Miller W (2000) A greedy algorithm for aligning DNA sequences. J Comput Biol 7:203–214)
   
-4-c)  
+4-b) You can select e-value when searching for homology.
+
+4-c) You can select the database to search.
   
-4-d)  
+4-d) Select the result display format.
   
-4-e)  
+4-e) Enter the nucleotide sequence for your search.
   
-4-f)  
+4-f) It is a button for execute the search.
   
-4-g)  
-blat (Kent, W.J. 2002. BLAT -- The BLAST-Like Alignment Tool. Genome Research 4: 656-664.)
+4-g) blat (Kent, W.J. 2002. BLAT -- The BLAST-Like Alignment Tool. Genome Research 4: 656-664.)
   
-4-h)  
+4-h) You can select the database to search.
   
-4-i)  
+4-i) Select the result display format.
   
-4-j)  
+4-j) Enter the nucleotide sequence for your search.
   
-4-k)  
+4-k) It is a button to execute the search.
   

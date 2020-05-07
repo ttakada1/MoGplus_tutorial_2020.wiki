@@ -1,7 +1,7 @@
 Homology search for the internal data
-
-MoG+ provides two algorithms (Megablast and blat) as a homology search function for internal data.
-
+  
+[Blast] Function to perform homology nucleotide sequence search on pseudo-nucleotide sequences (internal data) reconstructed with MSM and JF1 polymorphism information according to GRCm38 refference genome cordinates. BLAST and Blat can be selected as the search algorithms. 
+  
 ![MoG+ blast](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_blast.png)
   
   

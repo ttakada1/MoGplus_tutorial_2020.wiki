@@ -6,15 +6,13 @@
   
 5-b) MoG+ have released polymorphism data (tsv format) related to MSM/Ms and JF1/Ms strains. 
   
-5-c) High quality version of MSM/Ms nucleotide polymorphism data (Information on data production will be disclosed later.
-). 
-
+5-c) High quality version of MSM/Ms nucleotide polymorphism data (Information on data production will be disclosed later). 
   
-5-d)  
+5-d) MoG+ have released the genome information of MSM/Ms analyzed by the support of the NBRP genome information upgrading project (2016).
   
-5-e)  
+5-e) MoG+ have released the genome information of JF1/Ms analyzed by the support of the NBRP genome information upgrading project (2017).
   
-5-f)  
+5-f) The data related to Dou et al., 2014 (https://doi.org/10.1002/bimj.201200178). 
   
 5-g)  
   

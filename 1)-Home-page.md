@@ -7,7 +7,7 @@
   
 1-b) [VariantTable] MoG+ provides data retrieval function for displays polymorphism information by chromosomal position (including area covered by CDS) based on GRCm38 reference genome in the table. Search results can be downloaded. In addition, 10 wild-derived inbred strains that have been released in the database, MoG+ can also display polymorphism information of 36 inbred mouse strains registered in the dbSNP database.  
   
-1-c)  [SequenceCutter] MoG+ provides pseudo-nucleotide sequences that reconstructed based on the  psepolymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 refference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
+1-c)  [SequenceCutter] MoG+ provides fixed length of pseudo-nucleotide sequences that reconstructed based on the  psepolymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 refference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
   
 1-d)  [Blast] Function to perform homology nucleotide sequence search on pseudo-nucleotide sequences reconstructed with MSM and JF1 polymorphism information according to GRCm38 refference genome cordinates. BLAST and Blat can be selected as the search algorithms.  
   

@@ -41,7 +41,7 @@
   
 2-2-f) By clicking the coordinates of the search result, you can move to the relevant nucleotide on the Map View windows.
   
-2-2-g) Indicates the type of nucleotide of a reference, C57BL/6J.
+2-2-g) Indicates the type of nucleotide of a reference mouse strain, C57BL/6J.
   
 2-2-h) When there is a nucleotide polymorphism with respect to the reference nucleotide, the other nucleotide type is displayed. If you over the cursor on the cell, the strain you are observing will be displayed. The same nucleotide as the reference is indicated by [.]. [n.d.] is displayed when the nucleotide information of the relevant strain is not registered in the dbSNP.    
   

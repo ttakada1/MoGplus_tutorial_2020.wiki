@@ -1,4 +1,4 @@
-[SequenceCutter] MoG+ provides pseudo-nucleotide sequences that reconstructed based on the  psepolymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 refference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
+[SequenceCutter] MoG+ provides fixed length of pseudo-nucleotide sequences that reconstructed based on the  psepolymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 refference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
   
 ### 3-1) Description of the SequenceCutter functions  
 

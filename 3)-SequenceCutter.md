@@ -6,7 +6,7 @@
   
 3-1-a) Select the mouse strain names to obtain the fixed length of pseudo-nucleotide sequences (other than C57BL/6J).
   
-3-1-b) Select the Genome button.
+3-1-b) Select the Genome button to obtain the fixed length of pseudo-nucleotide sequences from the desired chromosomal region.
   
 3-1-c) Select the chromosome number and specify the start position and end position of the desired display area of pseudo-nucleotide sequences.
   

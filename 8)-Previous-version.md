@@ -6,4 +6,4 @@
   
 8-b) A link to the MoG + top (home) page.   
 
-8-c) Links to the papers related to this webpage.
+8-c) A Link to the papers related to this webpage.

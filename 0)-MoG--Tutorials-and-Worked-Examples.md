@@ -1,4 +1,4 @@
-###  Guide to MoG+ and search pages
+###  MoG+ Tutorials and Worked Examples
   
 Summary  
   

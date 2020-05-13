@@ -1,8 +1,10 @@
 ###  MoG+ Tutorials and Worked Examples
+Fill in later  
+[Summary]  
   
-Summary  
-  
-Database construction
+[Database construction]
 
-History
+[History]
+
+[Contributors]
 

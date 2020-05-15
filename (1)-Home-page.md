@@ -1,7 +1,7 @@
 ## 1. MoG+ home page 
 ![MoG+ top page](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_top.png)
   
-[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
 
 ### Explanation and/or function of each part
   

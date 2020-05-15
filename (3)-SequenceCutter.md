@@ -1,6 +1,6 @@
-[SequenceCutter] MoG+ provides fixed length of pseudo-nucleotide sequences that reconstructed based on the  psepolymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 refference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
+[SequenceCutter] MoG+ provides fixed length of pseudo-nucleotide sequences that reconstructed based on the polymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 reference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
 
-[Retern to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
   
 ### 3-1) Description of the SequenceCutter functions  
 
@@ -32,7 +32,7 @@
 
 3-1-m) The information converted by the [i-l] action is displayed.  
 
-[Retern to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
 
 ### 3-2) Description of the results of SequenceCutter search  
 ![mogplus_sequencecutter_result1](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_sequencecutter_result1.png)
@@ -57,9 +57,9 @@
   
 3-2-h) The forward / reverse sequence of the displayed nucleotide sequence is converted to the corresponding amino acid sequence in which the frame is shifted by one nucleotide base.
   
-3-2-i) The result of the function [e] that displays the complementary strand of the displayed nucleotide sequenceobtained by the action of [d] is shown.
+3-2-i) The result of the function [e] that displays the complementary strand of the displayed nucleotide sequence obtained by the action of [d] is shown.
 
-[Retern to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
 
 
 

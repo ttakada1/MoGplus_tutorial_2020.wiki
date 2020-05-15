@@ -1,3 +1,3 @@
-Welcome to the MoGplus_tutorial_2020 wiki!
+Welcome to MoG+ tutorial wiki!
 
 [Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)    

@@ -1,6 +1,6 @@
 [Download] You can download various information about genomic polymorphism and phenotype variations related to MoG+ associated mouse strains.  
 
-[Retern to Download](https://molossinus.brc.riken.jp/pub/)
+[Return to Download](https://molossinus.brc.riken.jp/pub/)
 
 ![MoG+ download](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_download.png)  
   
@@ -22,4 +22,4 @@
   
 5-i) Related data of Takada et al., Genome Research 2013 (https://doi.org/10.1101/gr.156497.113).  
 
-[Retern to Download](https://molossinus.brc.riken.jp/pub/)
+[Return to Download](https://molossinus.brc.riken.jp/pub/)

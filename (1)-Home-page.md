@@ -1,6 +1,8 @@
 ## 1. MoG+ home page 
 ![MoG+ top page](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_top.png)
   
+[Retern to Home page](https://molossinus.brc.riken.jp/mogplus/)
+
 ### Explanation and/or function of each part
   
 1-a) [Home button] Move to the home page. 
@@ -42,4 +44,6 @@
 1-s) [Related references of the database] Links to the papers related to MoG+.  
   
 1-t) [Related websits of the database] Links to the other webpages related to MoG+.  
+
+[Retern to Home page](https://molossinus.brc.riken.jp/mogplus/)
 

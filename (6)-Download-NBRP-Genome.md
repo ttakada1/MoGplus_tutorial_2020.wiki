@@ -1,6 +1,7 @@
 [Download NBRP Genome] MoG+ have released genome information which analyzed by the support of NBRP genome information upgrading project.
   
-[Return to Download NBRP Genome data](https://molossinus.brc.riken.jp/mogplus/about/aboutagp)
+[Return to Download NBRP Genome data](https://molossinus.brc.riken.jp/mogplus/about/aboutagp)  
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
 
 6-1) Function to view and download data that obtained by NBRP Genome Information Upgrading Program 
 
@@ -12,4 +13,5 @@
   
 6-1-c)  Links to the genome information of JF1/Ms strain that obtained by the support of NBRP genome information upgrading project (FY2017) .
 
-[Return to Download NBRP Genome data](https://molossinus.brc.riken.jp/mogplus/about/aboutagp)
+[Return to Download NBRP Genome data](https://molossinus.brc.riken.jp/mogplus/about/aboutagp)  
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)    

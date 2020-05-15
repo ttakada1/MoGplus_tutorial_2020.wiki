@@ -5,7 +5,7 @@
 
 ### Explanation and/or function of each part
   
-1-a) [Home button] Move to the home page. 
+1-a) [Home button] Retern to home page. 
   
 1-b) [VariantTable] MoG+ provides data retrieval function for displays polymorphism information by chromosomal position (including area covered by CDS) based on GRCm38 reference genome in the table. Search results can be downloaded. In addition, 10 wild-derived inbred strains that have been released in the database, MoG+ can also display polymorphism information of 36 inbred mouse strains registered in the dbSNP database.  
   
@@ -41,9 +41,9 @@
   
 1-r)  [Information of individual mouse strain] Information of individual  mouse strains which provided nucleotide polymorphisms from MoG+.  
   
-1-s) [Related references of the database] Links to the papers related to MoG+.  
+1-s) [Related references of the database] Links to papers related to MoG+.  
   
-1-t) [Related websits of the database] Links to the other webpages related to MoG+.  
+1-t) [Related websits of the database] Links to other webpages related to MoG+.  
 
 [Retern to Home page](https://molossinus.brc.riken.jp/mogplus/)
 

@@ -2,7 +2,8 @@ Homology search for the internal data
   
 [Blast] Function to perform homology nucleotide sequence search on pseudo-nucleotide sequences (internal data) reconstructed with MSM and JF1 polymorphism information according to GRCm38 reference genome coordinates. BLAST and Blat can be selected as the search algorithms. 
 
-[Return to Homology search](https://molossinus.brc.riken.jp/mogplus/blastSearch/)
+[Return to Homology search](https://molossinus.brc.riken.jp/mogplus/blastSearch/)  
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)   
   
 ![MoG+ blast](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_blast.png)
   
@@ -32,4 +33,5 @@ Megablast
   
 4-k) It is a button to execute the search.
   
-[Return to Homology search](https://molossinus.brc.riken.jp/mogplus/blastSearch/)
+[Return to Homology search](https://molossinus.brc.riken.jp/mogplus/blastSearch/)  
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  

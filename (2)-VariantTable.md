@@ -1,4 +1,6 @@
 [VariantTable] MoG+ provides data retrieval function for displays polymorphism information by chromosomal position (including area covered by CDS) based on GRCm38 reference genome in the table. Search results can be downloaded. In addition, 10 wild-derived inbred strains that have been released in the database, MoG + can also display polymorphism information of 36 inbred mouse strains registered in the dbSNP database.  
+
+[Retern to VariantTable](https://molossinus.brc.riken.jp/mogplus/variantTable/)
   
 ### 2-1) Description of the VariantTable functions  
 
@@ -22,7 +24,7 @@
   
 2-1-i)  Used when executing [h]. When CDS is selected, Target CDS Information is displayed.
   
-  
+[Retern to VariantTable](https://molossinus.brc.riken.jp/mogplus/variantTable/)  
 
 ### 2-2) Description of the results for VariantTable search
 ![VariantTable result exsample](https://github.com/ttakada1/MoGplus_tutorial_2020/blob/images/mogplus_varianttable_result1.png)  
@@ -45,4 +47,4 @@
   
 2-2-h) When there is a nucleotide polymorphism with respect to the reference nucleotide, the other nucleotide type is displayed. If you over the cursor on the cell, the strain you are observing will be displayed. The same nucleotide as the reference is indicated by [.]. [n.d.] is displayed when the nucleotide information of the relevant strain is not registered in the dbSNP.    
   
-
+[Retern to VariantTable](https://molossinus.brc.riken.jp/mogplus/variantTable/)

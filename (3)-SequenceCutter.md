@@ -1,6 +1,6 @@
 [SequenceCutter] MoG+ provides fixed length of pseudo-nucleotide sequences that reconstructed based on the polymorphism information of 10 wild derived inbred strains (Mishima-battery) to GRCm38 reference genome. It has the function of acquiring sequences up to XXXkb at a search, and obtained nucleotide sequences will be processing.  Pseudo-nucleotide sequences does not support structural variation or GAP region of the reference sequences.  
 
-[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)  
 [Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
   
 ### 3-1) Description of the SequenceCutter functions  
@@ -33,7 +33,7 @@
 
 3-1-m) The information converted by the [i-l] action is displayed.  
 
-[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)  
 [Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
 
 ### 3-2) Description of the results of SequenceCutter search  
@@ -61,7 +61,7 @@
   
 3-2-i) The result of the function [e] that displays the complementary strand of the displayed nucleotide sequence obtained by the action of [d] is shown.
 
-[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)
+[Return to SequenceCutter](https://molossinus.brc.riken.jp/mogplus/seqMan/)  
 [Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
 
 

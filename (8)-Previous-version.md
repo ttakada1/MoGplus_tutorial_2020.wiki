@@ -6,4 +6,7 @@
   
 8-b) A link to the MoG + top (home) page.   
 
-8-c) A Link to the papers related to this webpage.
+8-c) A Link to the papers related to this webpage.  
+
+[Return to previous version of MoG+ (NIG_MoG) ](https://molossinus.brc.riken.jp/mogplus_b37/)
+[Return to MoG+ Home page](https://molossinus.brc.riken.jp/mogplus/)  
